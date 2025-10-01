@@ -1,0 +1,227 @@
+/* General */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: linear-gradient(to bottom, #1a1a40, #0a0a0a);
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111133;
+  padding: 10px 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: white;
+  background: #2e3aff;
+  padding: 8px 14px;
+  border-radius: 20px;
+  transition: all 0.3s;
+}
+
+.menu li a:hover {
+  background: #5a66ff;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+/* Secciones */
+.titulo {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.books {
+  margin: 30px;
+  background: #1c1c2c;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.books h2 {
+  margin-bottom: 15px;
+  border-bottom: 2px solid #444;
+  padding-bottom: 5px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.book-card {
+  background: #2a2a44;
+  padding: 10px;
+  border-radius: 10px;
+  width: 150px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+}
+
+.book-card:hover {
+  transform: scale(1.05);
+}
+
+.book-card img {
+  width: 100px;
+  height: 150px;
+  border-radius: 6px;
+}
+
+.book-card button {
+  margin-top: 8px;
+  padding: 6px;
+  border: none;
+  border-radius: 6px;
+  background: #2e3aff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-card button:hover {
+  background: #5a66ff;
+}
+
+/* Formularios */
+.pedido-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+
+.pedido-form input,
+.pedido-form textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.pedido-form button {
+  background: #2e3aff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.pedido-form button:hover {
+  background: #5a66ff;
+}
+
+/* Historial y reseñas */
+#lista-historial li,
+#lista-resenas p {
+  background: #2a2a44;
+  padding: 8px;
+  border-radius: 6px;
+  margin: 5px 0;
+}
+/* Devolución */
+#lista-devolucion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.devol-card {
+  background: #2a2a44;
+  padding: 12px;
+  border-radius: 10px;
+  width: 160px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.devol-card img {
+  width: 100px;
+  height: 150px;
+  border-radius: 6px;
+}
+
+.devol-card button {
+  margin-top: 8px;
+  padding: 6px;
+  border: none;
+  border-radius: 6px;
+  background: crimson;
+  color: white;
+  cursor: pointer;
+}
+
+.devol-card button:hover {
+  background: darkred;
+}
+.estrellas {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.estrellas span {
+  font-size: 24px;
+  color: #666;
+  transition: color 0.2s;
+  padding: 0 4px;
+}
+
+.estrellas span.seleccionado,
+.estrellas span:hover,
+.estrellas span:hover ~ span {
+  color: gold;
+}
+/* Historial */
+.historial-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #2a2a44;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.historial-item img {
+  width: 40px;
+  height: 60px;
+  border-radius: 4px;
+}
+.contacto {
+  margin-bottom: 20px;
+}
+
+.resena-card {
+  background: #1c1c2c;
+  padding: 10px 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  text-align: left;
+}
